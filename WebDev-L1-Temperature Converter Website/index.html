@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Temperature Converter</h1>
+        
+        <div class="converter-box">
+            <!-- Input Section -->
+            <div class="input-section">
+                <label for="tempInput">Temperature Value:</label>
+                <div class="input-group">
+                    <input 
+                        type="number" 
+                        id="tempInput" 
+                        placeholder="Enter temperature value"
+                        step="0.01"
+                    >
+                    <span class="error-message" id="errorMessage"></span>
+                </div>
+            </div>
+
+            <!-- Input Unit Selector -->
+            <div class="unit-selector-section">
+                <label>Select Input Unit:</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="inputUnit" value="celsius" checked>
+                        Celsius (°C)
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="inputUnit" value="fahrenheit">
+                        Fahrenheit (°F)
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="inputUnit" value="kelvin">
+                        Kelvin (K)
+                    </label>
+                </div>
+            </div>
+
+            <!-- Convert Button -->
+            <button id="convertBtn" class="convert-btn">Convert</button>
+
+            <!-- Error Alert -->
+            <div class="alert" id="alert" style="display: none;"></div>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <h2>Converted Values</h2>
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-value" id="celsiusResult">-</div>
+                        <div class="result-label">Celsius (°C)</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-value" id="fahrenheitResult">-</div>
+                        <div class="result-label">Fahrenheit (°F)</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-value" id="kelvinResult">-</div>
+                        <div class="result-label">Kelvin (K)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Information Section -->
+        <div class="info-section">
+            <h3>Conversion Formulas</h3>
+            <ul>
+                <li><strong>Celsius to Fahrenheit:</strong> (°C × 9/5) + 32</li>
+                <li><strong>Fahrenheit to Celsius:</strong> (°F − 32) × 5/9</li>
+                <li><strong>Celsius to Kelvin:</strong> °C + 273.15</li>
+                <li><strong>Kelvin to Celsius:</strong> K − 273.15</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
